@@ -1,0 +1,35 @@
+Seza — Untap f780b731
+Source: https://untap.in/deck/f780b731
+Retrieved: 2026-11-17
+
+deck-1
+3 x Torrent of Great Sin, Seza [dz-bt17]
+3 x Stacked Grand Erudition [dz-bt12/fr12]
+3 x Secret Great Sin Heroine, Myun [dz-bt17/019]
+3 x Rookie Jailer, Pasia [dz-bt17/026]
+1 x Sin of Whip Assault, Marmen [dz-bt17]
+1 x Depravity Funeral Judgment, Valack [dz-ss11/002]
+1 x Protection: Twincast [dz-bt03/043]
+2 x Sin of Breaking Strike, Enkarou [dz-bt17]
+4 x Fragment of Utopia, Ima [dz-bt17/006]
+3 x Illusory Lantern Demonic Lady, Forcalor [dz-bt03-008]
+3 x Sin of String Severance, Centro [dz-bt17/064]
+3 x Brainwash Swirler [d-bt04-006en]
+3 x Ridicule Disruptor [dz-bt01/058]
+1 x Elementaria Sanctitude [d-pr/264]
+4 x Lively Breath Dragon [d-bt06/075]
+4 x Stem Deviate Dragon [d-bt03/036]
+3 x Strange Noise of Ruin, Aduro [dz-bt06/028]
+1 x Spiritual King of Storms, Cycloned [custom]
+4 x Sensuality Elixir, Faevronia [trotbh]
+
+pile-facedown
+1 x Torrent of Great Sin, Seza [dz-bt17]
+1 x Intentions Remained Hidden, Seza [dz-bt17]
+1 x A Swing of Determination, Seza [dz-bt17]
+1 x One Unsuited for the Great Sins, Seza [dz-bt17]
+1 x Energy Generator [Suzune Fantome] [custom]
+
+sideboard-one
+1 x Sin of Space Scraping, Terrijino [dz-bt17/062]
+

@@ -1,0 +1,281 @@
+{
+  "source": "https://en.cf-vanguard.com/special-series-09-revival-selection-youtuber-collab-special/",
+  "adaptation": "Ultima 1 -> Saint of Twin Sword +1 due to Thai Over Trigger restriction",
+  "cards": [
+    {
+      "zone": "g",
+      "grade": "4",
+      "name": "Little Great Sage, Marron",
+      "count": 2,
+      "cardno": "G-BT11/025EN",
+      "page": "https://en.cf-vanguard.com/cardlist/?cardno=G-BT11/025EN",
+      "original_image": "https://en.cf-vanguard.com/wordpress/wp-content/images/cardlist/s/gbt11_025.png",
+      "image": "cards/blaster-premium-reference/G-BT11-025EN.png",
+      "image_language": "English"
+    },
+    {
+      "zone": "g",
+      "grade": "4",
+      "name": "Dark Element, Dizmel",
+      "count": 1,
+      "cardno": "G-FC03/051EN",
+      "page": "https://en.cf-vanguard.com/cardlist/?cardno=G-FC03/051EN",
+      "original_image": "https://en.cf-vanguard.com/wordpress/wp-content/images/cardlist/s/gfc03_051.png",
+      "image": "cards/blaster-premium-reference/G-FC03-051EN.png",
+      "image_language": "English"
+    },
+    {
+      "zone": "g",
+      "grade": "4",
+      "name": "Divine Knight of Condensed Light, Olbius Avalon",
+      "count": 1,
+      "cardno": "G-FC04/001EN",
+      "page": "https://en.cf-vanguard.com/cardlist/?cardno=G-FC04/001EN",
+      "original_image": "https://en.cf-vanguard.com/wordpress/wp-content/images/cardlist/s/gfc04_001.png",
+      "image": "cards/blaster-premium-reference/G-FC04-001EN.png",
+      "image_language": "English"
+    },
+    {
+      "zone": "g",
+      "grade": "4",
+      "name": "Great Flash, Iseult",
+      "count": 1,
+      "cardno": "G-LD03/003EN",
+      "page": "https://en.cf-vanguard.com/cardlist/?cardno=G-LD03/003EN",
+      "original_image": "https://en.cf-vanguard.com/wordpress/wp-content/images/cardlist/s/gld03_003.png",
+      "image": "cards/blaster-premium-reference/G-LD03-003EN.png",
+      "image_language": "English"
+    },
+    {
+      "zone": "g",
+      "grade": "4",
+      "name": "Progenitor Dragon of Total Purity, Agnos",
+      "count": 1,
+      "cardno": "V-SS01/001EN",
+      "page": "https://en.cf-vanguard.com/cardlist/?cardno=V-SS01/001EN",
+      "original_image": "https://en.cf-vanguard.com/wordpress/wp-content/images/cardlist/vss01/vss01_001.png",
+      "image": "cards/blaster-premium-reference/V-SS01-001EN.png",
+      "image_language": "English"
+    },
+    {
+      "zone": "g",
+      "grade": "4",
+      "name": "Divine Knight of Twin Absolutes, Saint of Twin Sword",
+      "count": 4,
+      "cardno": "V-SS01/007EN",
+      "page": "https://en.cf-vanguard.com/cardlist/?cardno=V-SS01/007EN",
+      "original_image": "https://en.cf-vanguard.com/wordpress/wp-content/images/cardlist/vss01/vss01_007.png",
+      "image": "cards/blaster-premium-reference/V-SS01-007EN.png",
+      "image_language": "English"
+    },
+    {
+      "zone": "g",
+      "grade": "4",
+      "name": "Holy Dragon, Crystaluster Dragon",
+      "count": 3,
+      "cardno": "V-SS05/002EN",
+      "page": "https://en.cf-vanguard.com/cardlist/?cardno=V-SS05/002EN",
+      "original_image": "https://en.cf-vanguard.com/wordpress/wp-content/images/cardlist/vss05/vss05_002.png",
+      "image": "cards/blaster-premium-reference/V-SS05-002EN.png",
+      "image_language": "English"
+    },
+    {
+      "zone": "g",
+      "grade": "4",
+      "name": "Holy Divine Knight, Gancelot Peace Saver",
+      "count": 1,
+      "cardno": "V-SS09/001EN",
+      "page": "https://en.cf-vanguard.com/cardlist/?cardno=V-SS09/001EN",
+      "original_image": "https://en.cf-vanguard.com/wordpress/wp-content/images/cardlist/vss09/vss09_001.png",
+      "image": "cards/blaster-premium-reference/V-SS09-001EN.png",
+      "image_language": "English"
+    },
+    {
+      "zone": "g",
+      "grade": "4",
+      "name": "Holy Beast, Divine Maskkgal",
+      "count": 2,
+      "cardno": "V-SS09/002EN",
+      "page": "https://en.cf-vanguard.com/cardlist/?cardno=V-SS09/002EN",
+      "original_image": "https://en.cf-vanguard.com/wordpress/wp-content/images/cardlist/vss09/vss09_002.png",
+      "image": "cards/blaster-premium-reference/V-SS09-002EN.png",
+      "image_language": "English"
+    },
+    {
+      "zone": "main",
+      "grade": "3",
+      "name": "Majesty Lord Blaster",
+      "count": 4,
+      "cardno": "V-SS04/001EN",
+      "page": "https://en.cf-vanguard.com/cardlist/?cardno=V-SS04/001EN",
+      "original_image": "https://en.cf-vanguard.com/wordpress/wp-content/images/cardlist/vss04/vss04_001.png",
+      "image": "cards/blaster-premium-reference/V-SS04-001EN.png",
+      "image_language": "English"
+    },
+    {
+      "zone": "main",
+      "grade": "2",
+      "name": "Blaster Dark",
+      "count": 4,
+      "cardno": "V-SS04/005EN",
+      "page": "https://en.cf-vanguard.com/cardlist/?cardno=V-SS04/005EN",
+      "original_image": "https://en.cf-vanguard.com/wordpress/wp-content/images/cardlist/vss04/vss04_005.png",
+      "image": "cards/blaster-premium-reference/V-SS04-005EN.png",
+      "image_language": "English"
+    },
+    {
+      "zone": "main",
+      "grade": "2",
+      "name": "Favored Pupil of Light and Dark, Llew",
+      "count": 4,
+      "cardno": "V-SS09/004EN",
+      "page": "https://en.cf-vanguard.com/cardlist/?cardno=V-SS09/004EN",
+      "original_image": "https://en.cf-vanguard.com/wordpress/wp-content/images/cardlist/vss09/vss09_004.png",
+      "image": "cards/blaster-premium-reference/V-SS09-004EN.png",
+      "image_language": "English"
+    },
+    {
+      "zone": "main",
+      "grade": "2",
+      "name": "Blaster Blade",
+      "count": 4,
+      "cardno": "V-TD01/004EN",
+      "page": "https://en.cf-vanguard.com/cardlist/?cardno=V-TD01/004EN",
+      "original_image": "https://en.cf-vanguard.com/wordpress/wp-content/images/cardlist/s/vtd01_004.png",
+      "image": "cards/blaster-premium-reference/V-TD01-004EN.png",
+      "image_language": "English"
+    },
+    {
+      "zone": "main",
+      "grade": "2",
+      "name": "Absolute Blade Knight, Livarot",
+      "count": 4,
+      "cardno": "V-TD11/003EN",
+      "page": "https://en.cf-vanguard.com/cardlist/?cardno=V-TD11/003EN",
+      "original_image": "https://en.cf-vanguard.com/wordpress/wp-content/images/cardlist/vtd11/vtd11_003.png",
+      "image": "cards/blaster-premium-reference/V-TD11-003EN.png",
+      "image_language": "English"
+    },
+    {
+      "zone": "main",
+      "grade": "1",
+      "name": "Blaster-friend, Barcgal",
+      "count": 4,
+      "cardno": "G-BT06/048EN",
+      "page": "https://en.cf-vanguard.com/cardlist/?cardno=G-BT06/048EN",
+      "original_image": "https://en.cf-vanguard.com/wordpress/wp-content/images/cardlist/s/gbt06_048.png",
+      "image": "cards/blaster-premium-reference/G-BT06-048EN.png",
+      "image_language": "English"
+    },
+    {
+      "zone": "main",
+      "grade": "1",
+      "name": "Little Sage, Marron",
+      "count": 2,
+      "cardno": "V-BT01/014EN",
+      "page": "https://en.cf-vanguard.com/cardlist/?cardno=V-BT01/014EN",
+      "original_image": "https://en.cf-vanguard.com/wordpress/wp-content/images/cardlist/s/vbt01_014.png",
+      "image": "cards/blaster-premium-reference/V-BT01-014EN.png",
+      "image_language": "English"
+    },
+    {
+      "zone": "main",
+      "grade": "1",
+      "name": "Indestructible Knight, Earina",
+      "count": 1,
+      "cardno": "V-BT05/029EN",
+      "page": "https://en.cf-vanguard.com/cardlist/?cardno=V-BT05/029EN",
+      "original_image": "https://en.cf-vanguard.com/wordpress/wp-content/images/cardlist/vbt05/VBT05_029EN.png",
+      "image": "cards/blaster-premium-reference/V-BT05-029EN.png",
+      "image_language": "English"
+    },
+    {
+      "zone": "main",
+      "grade": "1",
+      "name": "Wingal Brave",
+      "count": 3,
+      "cardno": "V-SS04/008EN",
+      "page": "https://en.cf-vanguard.com/cardlist/?cardno=V-SS04/008EN",
+      "original_image": "https://en.cf-vanguard.com/wordpress/wp-content/images/cardlist/vss04/vss04_008.png",
+      "image": "cards/blaster-premium-reference/V-SS04-008EN.png",
+      "image_language": "English"
+    },
+    {
+      "zone": "main",
+      "grade": "0",
+      "name": "Wingal Brave",
+      "count": 1,
+      "cardno": "BT05/016EN",
+      "page": "https://en.cf-vanguard.com/cardlist/?cardno=BT05/016EN",
+      "original_image": "https://en.cf-vanguard.com/wordpress/wp-content/images/cardlist/s/bt_05_016.jpg",
+      "image": "cards/blaster-premium-reference/BT05-016EN.png",
+      "image_language": "English"
+    },
+    {
+      "zone": "main",
+      "grade": "0",
+      "name": "Light Dragon Deity of Honors, Amartinoa",
+      "count": 1,
+      "cardno": "D-BT01/022EN",
+      "page": "https://en.cf-vanguard.com/cardlist/?cardno=D-BT01/022EN",
+      "original_image": "https://en.cf-vanguard.com/wordpress/wp-content/images/cardlist/dbt01/dbt01_022.png",
+      "image": "cards/blaster-premium-reference/D-BT01-022EN.png",
+      "image_language": "English"
+    },
+    {
+      "zone": "main",
+      "grade": "0",
+      "name": "Flash Shield, Iseult",
+      "count": 3,
+      "cardno": "V-BT01/015EN",
+      "page": "https://en.cf-vanguard.com/cardlist/?cardno=V-BT01/015EN",
+      "original_image": "https://en.cf-vanguard.com/wordpress/wp-content/images/cardlist/s/vbt01_015.png",
+      "image": "cards/blaster-premium-reference/V-BT01-015EN.png",
+      "image_language": "English"
+    },
+    {
+      "zone": "main",
+      "grade": "0",
+      "name": "Sentflare Dracokid",
+      "count": 4,
+      "cardno": "V-SS05/026EN",
+      "page": "https://en.cf-vanguard.com/cardlist/?cardno=V-SS05/026EN",
+      "original_image": "https://en.cf-vanguard.com/wordpress/wp-content/images/cardlist/vss05/vss05_026.png",
+      "image": "cards/blaster-premium-reference/V-SS05-026EN.png",
+      "image_language": "English"
+    },
+    {
+      "zone": "main",
+      "grade": "0",
+      "name": "Floral Paladin, Flogal",
+      "count": 4,
+      "cardno": "V-SS09/006EN",
+      "page": "https://en.cf-vanguard.com/cardlist/?cardno=V-SS09/006EN",
+      "original_image": "https://en.cf-vanguard.com/wordpress/wp-content/images/cardlist/vss09/vss09_006.png",
+      "image": "cards/blaster-premium-reference/V-SS09-006EN.png",
+      "image_language": "English"
+    },
+    {
+      "zone": "main",
+      "grade": "0",
+      "name": "Yggdrasil Maiden, Elaine",
+      "count": 4,
+      "cardno": "V-TD01/015EN",
+      "page": "https://en.cf-vanguard.com/cardlist/?cardno=V-TD01/015EN",
+      "original_image": "https://en.cf-vanguard.com/wordpress/wp-content/images/cardlist/s/vtd01_015.png",
+      "image": "cards/blaster-premium-reference/V-TD01-015EN.png",
+      "image_language": "English"
+    },
+    {
+      "zone": "main",
+      "grade": "2",
+      "name": "When Light and Darkness Intersects",
+      "count": 3,
+      "cardno": "V-SS04/017EN",
+      "page": "https://en.cf-vanguard.com/cardlist/?cardno=V-SS04/017EN",
+      "original_image": "https://en.cf-vanguard.com/wordpress/wp-content/images/cardlist/vss04/vss04_017.png",
+      "image": "cards/blaster-premium-reference/V-SS04-017EN.png",
+      "image_language": "English"
+    }
+  ]
+}

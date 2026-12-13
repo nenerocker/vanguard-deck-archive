@@ -1,0 +1,34 @@
+BLASTER × P-FD16 — สูตรทดลอง
+Main 50 + G Zone 16; จำนวน P-FD16 ต่อกล่องรอตรวจ
+
+MAIN 50
+4x Majesty Lord Blaster | V-SS04/001EN
+4x Blaster Dark | V-SS04/005EN
+4x Favored Pupil of Light and Dark, Llew | V-SS09/004EN
+4x Blaster Blade | V-TD01/004EN
+2x Absolute Blade Knight, Livarot | V-TD11/003EN
+4x Blaster-friend, Barcgal | G-BT06/048EN
+1x Indestructible Knight, Earina | V-BT05/029EN
+3x Wingal Brave | V-SS04/008EN
+1x Wingal Brave | BT05/016EN
+1x Light Dragon Deity of Honors, Amartinoa | P-FD16/032TH
+3x Flash Shield, Iseult | P-FD16/029TH
+4x Sentflare Dracokid | P-FD16/027TH
+4x Floral Paladin, Flogal | V-SS09/006EN
+3x When Light and Darkness Intersects | V-SS04/017EN
+2x อัศวินแสงพริบตา คาดเวล | P-FD16/014TH
+2x อัศวินแห่งต้นลอเรล ซิซิลุส | P-FD16/023TH
+2x ฮีลทริกเกอร์ แองเจิล | P-FD16/033TH
+2x อินโนเซนท์ฮอร์น・ดราก้อน | P-FD16/034TH
+
+G ZONE 16
+2x Little Great Sage, Marron | G-BT11/025EN
+1x Dark Element, Dizmel | G-FC03/051EN
+1x Divine Knight of Condensed Light, Olbius Avalon | G-FC04/001EN
+1x Great Flash, Iseult | G-LD03/003EN
+3x Divine Knight of Twin Absolutes, Saint of Twin Sword | P-FD16/004TH
+3x Holy Dragon, Crystaluster Dragon | P-FD16/005TH
+1x Holy Divine Knight, Gancelot Peace Saver | V-SS09/001EN
+2x Holy Beast, Divine Maskkgal | V-SS09/002EN
+1x อัศวินศักดิ์สิทธิ์ผู้เลือนลาง กาเบลด | P-FD16/001TH
+1x จีการ์เดียน P-FD16/007 | P-FD16/007TH

@@ -1,0 +1,25 @@
+.duel-mode{background:radial-gradient(ellipse at top,#18334b,transparent 65%),#080f18}.duel-mode .practice-heading{border-left:4px solid #77d5da;padding-left:16px}.duel-mode #setup{border-color:#4b7d89}.duel-mode.in-match .practice-heading,.duel-mode.in-match .archive-links,.duel-mode.in-match header,.duel-mode.in-match .training-strip{display:none}.duel-mode.in-match main{max-width:1480px;padding:10px}.duel-mode .duel-score{color:#a8f1e9;font-size:15px}.duel-mode .arena-table{grid-area:field}.duel-mode .command-panel{grid-area:commands;max-height:92vh;overflow:auto}.duel-mode .hand-panel{grid-area:hand;margin:0}.duel-mode .table-layout{grid-template-areas:"field commands" "hand commands";grid-template-columns:minmax(0,1fr) minmax(230px,27%);gap:8px}.duel-mode .arena-table:not(.arena-expanded) .circle{min-height:clamp(70px,10vh,104px)}.duel-mode .hand-cards{min-height:0}.duel-next{margin:8px 0 16px}.duel-mode #message:empty{min-height:5px}.duel-mode .lower-panels{margin-top:12px}@media(max-width:760px){.duel-mode .table-layout{grid-template-columns:1fr;grid-template-areas:"field" "hand" "commands"}.duel-mode .command-panel{max-height:none}.duel-mode .duel-score{width:100%}}
+
+.duel-mode .table-layout{grid-template-areas:"field commands";grid-template-columns:minmax(0,1.6fr) minmax(340px,1fr);align-items:start}
+.duel-mode .command-panel{background:linear-gradient(135deg,#163341,#0b1b27);border-top:3px solid #7ce0db;max-height:none;overflow:visible;position:static}
+.duel-mode .command-panel>.eyebrow{display:none}
+.duel-mode #action-title{margin:2px 0;font-size:23px;color:#ecfafa}
+.duel-mode #action-hint{color:#d1e2e2;line-height:1.6;margin:8px 0}
+.duel-mode .command-panel .hand-panel{margin:12px 0;padding:10px;background:#0a1721}
+.duel-mode .hand-panel>p{display:none}
+.duel-mode .hand-heading h2{font-size:16px}
+.duel-mode .hand-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;max-height:clamp(195px,31vh,345px);overflow:auto}
+.duel-mode .hand-card{min-width:0;padding:3px}
+.duel-mode .hand-card img{width:100%;height:clamp(62px,9vh,106px)}
+.duel-mode .hand-card .card-skill-button{display:inline-block;width:auto;margin:2px;font-size:9px;padding:2px}
+.duel-mode .hand-card.selected{border-color:#9af2c6;transform:none}
+.duel-mode .circle{isolation:isolate}
+.duel-mode .field-call{position:absolute;inset:auto auto 2px;z-index:8;padding:4px 9px;background:#b5ebbd;color:#153529;border:1px solid #fff;border-radius:4px;cursor:pointer}
+.duel-mode .phase-rail .active{font-size:12px;color:#fff;background:#18675c}
+.duel-mode #phase-actions{display:grid;grid-template-columns:1fr}
+.duel-mode #phase-actions button:disabled{opacity:.45}
+.duel-mode .arena-half .circle{background-image:radial-gradient(circle,transparent 48%,#95cd8a80 50%,transparent 54%,#73ac8155 60%,transparent 64%)}
+.duel-mode .enemy-half .circle{background-image:radial-gradient(circle,transparent 48%,#c7757980 50%,transparent 54%,#bb787855 60%,transparent 64%)}
+@media(max-width:760px){.duel-mode .table-layout{grid-template-columns:1fr;grid-template-areas:"commands" "field"}.duel-mode .hand-cards{display:flex;max-height:unset}.duel-mode .hand-card{flex:0 0 78px}.duel-mode .command-panel{padding:10px}.duel-mode[data-duel-phase=battle] .table-layout{grid-template-areas:"field" "commands"}}
+
+.duel-target-dialog{width:min(510px,94vw);max-height:90vh;overflow:auto;padding:20px;border:1px solid #7bc8c5;border-radius:12px;background:#11212f;color:#e5f5f4}.duel-target-dialog::backdrop{background:#020817cf}.duel-target-dialog h2{margin:0;font-size:22px}.duel-target-dialog button{font:inherit;cursor:pointer;background:#1d3948;color:#dfefef;border:1px solid #557584;border-radius:6px;padding:8px}.duel-target-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;margin:14px 0}.duel-target-grid button{display:grid;grid-template-columns:1fr auto;align-items:center;font:14px monospace}.duel-target-grid img{grid-column:span 2;width:100%;height:clamp(48px,11vh,96px);object-fit:contain}.duel-target-grid button:disabled{opacity:.35;min-height:48px}.duel-target-grid [aria-pressed=true]{outline:3px solid #ffd277;background:#493a25}.duel-target-dialog .duel-confirm{display:block;width:100%;background:#adddc4;color:#173028;margin:10px 0;font-weight:bold}.duel-target-dialog .duel-confirm:disabled{opacity:.45}
