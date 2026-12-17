@@ -1,9 +1,9 @@
 (()=>{'use strict';
 const main=document.querySelector('main');if(!main)return;
-const links=[['index.html','Luard'],['claret.html','Claret'],['chronojet.html','Chronojet'],['victor.html','Victor'],['blaster.html','Aichi'],['seza.html','Seza · ใหม่'],['kai.html','Kai Icon · ใหม่'],['phantom-blaster.html','Phantom Blaster Overlord'],['dz-ss22.html','26 Vanguards · ใหม่'],['practice.html?mode=duel','ดวลสามไฟท์'],['practice.html','ซ้อมไฟท์ 🎮'],['combos.html','ห้องฝึกคอมโบ']];
+const links=[['index.html','Luard'],['claret.html','Claret'],['chronojet.html','Chronojet'],['victor.html','Victor'],['blaster.html','Aichi'],['seza.html','Seza · ใหม่'],['kai.html','Kai Icon · ใหม่'],['phantom-blaster.html','Phantom Blaster Overlord'],['dz-ss22.html','26 Vanguards'],['dz-ss22.html#fight','เล่นเกม 26 เด็ค'],['dz-ss22.html#editor','จัดเด็คของฉัน'],['practice.html?mode=duel','ดวลสามไฟท์'],['practice.html','ซ้อมไฟท์ 🎮'],['combos.html','ห้องฝึกคอมโบ']];
 const nav=document.createElement('nav');nav.className='archive-links';nav.setAttribute('aria-label','เด็คและห้องฝึกทั้งหมด');
 const current=location.pathname.split('/').pop().replace(/\.html$/,'')||'index';
-for(const [href,label] of links){const a=document.createElement('a');a.href=href;a.textContent=label;if(href.replace('.html','')===current)a.setAttribute('aria-current','page');nav.append(a)}main.prepend(nav);
+for(const [href,label] of links){const a=document.createElement('a');a.href=href;a.textContent=label;if(current==='dz-ss22'&&href.includes('#'))a.onclick=e=>{e.preventDefault();history.replaceState(null,'',href);document.getElementById(href.endsWith('#fight')?'enter-fight':'edit-copy').click()};if(href.replace('.html','')===current)a.setAttribute('aria-current','page');nav.append(a)}main.prepend(nav);
 const hosts=[...document.querySelectorAll('[data-combo-page]')];if(!hosts.length)return;
 fetch('combo-lessons.json').then(r=>{if(!r.ok)throw Error(r.status);return r.json()}).then(data=>hosts.forEach(host=>{
  const lessons=host.dataset.comboPage==='all'?data:data.filter(x=>x.page===host.dataset.comboPage||(host.dataset.comboPage==='blaster.html'&&x.page==='blaster-gordon.html'));if(!lessons.length)return;
